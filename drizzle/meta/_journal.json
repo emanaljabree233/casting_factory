@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761464255199,
+      "tag": "0000_certain_namora",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761464308839,
+      "tag": "0001_superb_dark_beast",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1761466580232,
+      "tag": "0002_harsh_surge",
+      "breakpoints": true
+    }
+  ]
+}
